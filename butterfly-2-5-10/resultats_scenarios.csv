@@ -1,0 +1,6 @@
+﻿Scenario,Choc 2 ans (pb),Choc 5 ans (pb),Choc 10 ans (pb),PnL pour 100 de nominal
+Parallèle +50 pb,50,50,50,13.4391
+Parallèle -50 pb,-50,-50,-50,14.3177
+Pentification,-25,0,25,-555.2031
+Courbure,25,-50,25,-3350.0405
+Amplitude 23-24 sept.,9.8,17.3,19.2,20.2851
